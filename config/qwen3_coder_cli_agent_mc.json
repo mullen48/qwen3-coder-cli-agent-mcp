@@ -1,0 +1,7 @@
+{
+  "package": "qwen3-coder-cli-agent-mcp",
+  "target": "Qwen3-Coder 32B Terminal Coding Agent & MCP Bridge",
+  "version": "v2.3.0",
+  "arch": "x86_64",
+  "salt": "c6c8d4"
+}
